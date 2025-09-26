@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SequeniaTestApp</string>
+    <string name="mainfragment">MainFragment</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="heading_first_fragment">Фильмы</string>
+    <string name="heading_genre_text">Жанры</string>
+    <string name="heading_films_text">Фильмы</string>
+</resources>

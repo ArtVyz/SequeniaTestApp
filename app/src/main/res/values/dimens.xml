@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="size_for_main_heading">25sp</dimen>
+    <dimen name="size_for_heading">20sp</dimen>
+</resources>
